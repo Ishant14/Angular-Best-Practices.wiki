@@ -42,5 +42,20 @@ Botnets are networks of infected computers that are made to work together under 
 ## How do you remove malware?
 By using different antivirus software
 
+# BharatQR
+
+To make the payments process easier the Government of India has now launched the Bharat QR Code payments transfer mechanism for cashless electronics payments.
+
+Bharat QR Code will make use of QR codes system for payments across merchant outlets. QR code or Quick Response code is a two-dimensional machine-readable code that is made up of black and white squares. It is used to store URLs and other information. These can be read by the camera of a smartphone.
+
+According to RBI, the Bharat QR Code is the world’s first inter-operable payment acceptance solution. Bharat QR code aims at standardizing the QR code payment method through the country. Payment networks such as MasterCard, American Express and Visa have collaborated with National Payment Corporation of India (NPCI) to launch and promote the Bharat QR payment method. However, different merchant outlets across the country uses different QR codes.
+
+Bharat QR Code will allow all the merchants to receive digital payments without the use of Point-of-Sale (POS) swiping machine. It will allow the customers of any bank to use their smartphone app to make payment using their debit card. The benefit for the merchants would be that they don’t have to invest in buying the PoS machine which would also mean that the merchants will be able to do away with the transaction fees charged by the banks for using the PoS terminal.
+
+All that they have to do is, they will have to generate the Bharat QR Code and take a print out of it and stick it at their payment desk. The payment will take place via IMPS (Immediate Payment Services) and the money will get credited into their bank account instantly. Also that the merchants will not face the problems with regard to limits on the amount of money that they can accept every month through Bharat QR Code unlike Paytm, Freecharge and Mobikwik. The hassle of transferring money from wallet to bank account will be eliminated as well further making it easier to accept digital money.
+
+The Bharat QR Code also comes with security benefits. At present, when we swipe our debit or credit card, there are negligible possibilities that someone can capture our crucial details such as card number, expiry date or CVV. While OTP option is permitted for two-step-verification before the transaction gets authenticated, the risk of exposing of the card details still remains. In case of Bharat QR Code, the transaction is completed with boosted security and the card details remains under the control of the customer which is a great advantage.
+
+
 
 
