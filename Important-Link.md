@@ -1,0 +1,1 @@
+https://info.lightbend.com/ebook-reactive-microservices-the-evolution-of-microservices-at-scale-register.html?utm_source=dzone&utm_medium=post-roll-text&utm_campaign=COLL-2017-Reactive-Microsystems-The-Evolution-of-Microservices-at-Scale&utm_term=none&utm_content=java-zone
